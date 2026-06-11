@@ -2,7 +2,7 @@
 
 Product leader. 8 years at Samsung Food (Whisk), most recently Group Product Manager leading the product function across consumer growth, ML-powered experiences, and behavior change. Currently on sabbatical, shipping my own products end-to-end.
 
-I use code the way a PM should: to validate ideas fast, understand technical tradeoffs firsthand, and ship things real people use. Stack of choice: **React Native (Expo) · Supabase · Python · Claude API**.
+I use code to validate ideas fast, understand technical tradeoffs firsthand, and ship things real people use. Stack of choice: **React Native (Expo) · Supabase · Python · Claude API**.
 
 ## What I'm building
 
